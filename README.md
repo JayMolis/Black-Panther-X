@@ -2,10 +2,16 @@
 
 ![Banner Image](https://i.kickstarter.com/assets/052/789/843/b93f6a4d5dca6f05c96dde3f291efddf_original.png?fit=scale-down&origin=ugc&q=100&v=1772433974&width=680&sig=dF6wauFy%2FKcLZ31%2BWIIpeIftwo9y0EBquW6q6YUdlUQ%3D)
 
-## About Me 🚀
+## About the Company 🚀
 
-I'm a passionate **[Your Job Title / Developer Role]** with experience in **[technologies you're proficient in]**. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+Mirror Me Technology is driven by a core vision: "To create robots that transcend the limits of human locomotion and manipulation, leading the technological revolution in both consumer and industrial robotics." The company specializes in the field of legged robotics, focusing on overcoming critical technical barriers.
 
+The team possesses nearly a decade of accumulated theoretical research and engineering experience in intrinsic robot dynamics analysis, controller design, and integrated hardware-software development. This expertise has established a solid and advanced foundation for robotic R&D, providing powerful support for future technology transfer and real-world deployment.
+
+Leveraging its deep technical reserves, the team independently developed the world's first proprietary design software for legged robots. Using this software as the underlying technical framework, Mirror Me has achieved significant milestones:
+- Black Panther II: The "World's Fastest Robot," which set a new global record for robotic running with a peak speed of 13.4 m/s.
+- Bolt (February 2026): The company’s first full-size humanoid robot. Standing 175 cm tall and weighing 75 kg, Bolt achieved a peak speed of 10 m/s, making it the fastest humanoid robot in the world.
+- 21-DOF (Degrees of Freedom) bionic dexterous hand：This manipulator has already defeated human players in rhythm games and Tetris, and is now pushing the boundaries of precision control by taking on the technical challenge of performing Beethoven’s Symphony No. 5 on the piano.
 - 🌱 Currently learning: **[new technologies or skills you're currently learning]**
 - 🔭 Working on: **[current projects or side-projects]**
 - 🌍 Languages: **[programming languages and human languages you speak]**
