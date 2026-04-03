@@ -1,6 +1,6 @@
 # Hi there, Welcome to the Black Panther X GitHub! 👋
 
-![Banner Image](your_banner_image_url_here)
+![Banner Image](https://i.kickstarter.com/assets/052/789/843/b93f6a4d5dca6f05c96dde3f291efddf_original.png?fit=scale-down&origin=ugc&q=100&v=1772433974&width=680&sig=dF6wauFy%2FKcLZ31%2BWIIpeIftwo9y0EBquW6q6YUdlUQ%3D)
 
 ## About Me 🚀
 
